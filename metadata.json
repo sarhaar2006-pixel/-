@@ -1,0 +1,6 @@
+{
+  "name": "RASEEN — رصين",
+  "description": "رصين منصة بحثية ثنائية اللغة لإدارة المشاريع والأبحاث العلمية وفق المجالات البحثية الـ22 لمجالات رصين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
